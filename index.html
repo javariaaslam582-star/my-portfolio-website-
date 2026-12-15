@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Javeria Aslam — BS Mathematics student portfolio featuring academic projects in mathematics, data analytics, machine learning, databases, programming and finance.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:title" content="Javeria Aslam | Mathematics & Technology Portfolio">
+  <meta property="og:description" content="Academic projects, software applications, mathematics, data analytics and programming.">
+  <title>Javeria Aslam | Mathematics & Technology Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="projects.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Javeria Aslam home"><span class="brand-mark">JA</span><span>Javeria Aslam</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☼ <span>Theme</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> MATHEMATICS · DATA · TECHNOLOGY</p>
+        <h1>Javeria <span>Aslam</span></h1>
+        <h2>Turning mathematical thinking into practical solutions.</h2>
+        <p class="hero-text">BS Mathematics student exploring data analytics, machine learning, database systems, programming, financial mathematics and interactive mathematical software.</p>
+        <div class="hero-meta"><span>BS Mathematics</span><span>5th Semester</span><span>CASPAM</span></div>
+        <div class="hero-actions"><a class="btn primary" href="#projects">Explore Projects <span>↗</span></a><a class="btn secondary" href="#contact">Contact Me</a></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract mathematical and data-inspired artwork">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="art-core">∑<small>f(x)</small></div><span class="float-label label-a">01 / DATA</span><span class="float-label label-b">∫ MATH</span><span class="float-label label-c">SQL · PY</span>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE ↓</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 — INTRODUCTION</p><h2>About <span>Me</span></h2></div>
+      <div class="about-grid">
+        <div><p class="large-copy">I am <strong>Javeria Aslam</strong>, a BS Mathematics student interested in connecting mathematical concepts with practical computing and analytical work.</p><p class="muted">My academic and project work spans database design, Python applications, data analysis, machine learning studies, group theory, differential equations and quantitative finance. I enjoy learning by building, experimenting and explaining ideas clearly.</p></div>
+        <div class="info-panel"><div><span class="info-label">ACADEMIC PROGRAM</span><strong>BS Mathematics</strong></div><div><span class="info-label">CURRENTLY LISTED</span><strong>5th Semester</strong></div><div><span class="info-label">AFFILIATION</span><strong>Center for Advanced Studies in Mathematics, Pure and Applied Mathematics (CASPAM)</strong></div><div><span class="info-label">ROLL / PROJECT CODE</span><strong>BSM5_25_06</strong></div></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">02 — SELECTED WORK</p><h2>Projects & <span>Explorations</span></h2><p class="muted">Browse the academic work, applications and learning projects. Status labels distinguish recorded deployments from academic work and concepts.</p></div>
+      <div class="project-toolbar"><label class="search-wrap"><span>⌕</span><input id="projectSearch" type="search" placeholder="Search projects, tools or topics..." aria-label="Search projects"></label><div class="filter-list" id="filterList" aria-label="Filter projects by category"></div></div>
+      <div class="results-line"><span id="resultCount">16 projects</span><span>PROJECT INDEX / 2026</span></div>
+      <div class="project-grid" id="projectGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No projects match your search. Try another keyword or category.</div>
+    </section>
+
+    <section class="section planned-section">
+      <div class="section-heading"><p class="eyebrow">03 — FUTURE DIRECTIONS</p><h2>Explorations & <span>Planned Concepts</span></h2><p class="muted">Ideas kept separate from completed applications and academic deliverables.</p></div>
+      <div class="planned-grid" id="plannedGrid"></div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">04 — TOOLKIT</p><h2>Skills & <span>Areas of Study</span></h2><p class="muted">Grouped from the technologies and methods recorded in the project history. No proficiency ratings are assumed.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Programming</h3><p>Python · C++ · SQL</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>Data & Machine Learning</h3><p>pandas · NumPy · scikit-learn · DuckDB</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>Databases</h3><p>PostgreSQL · PL/pgSQL · pgAdmin 4</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3>Visualization & Apps</h3><p>Streamlit · Matplotlib · seaborn</p></article>
+        <article class="skill-card"><span class="skill-number">05</span><h3>Mathematical Methods</h3><p>Group Theory · Differential Equations · Regression · Optimization</p></article>
+        <article class="skill-card"><span class="skill-number">06</span><h3>Workflow</h3><p>GitHub · Project Documentation · Data Workflow</p></article>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="section-heading"><p class="eyebrow">05 — ACADEMIC BACKGROUND</p><h2>Education & <span>Learning</span></h2></div>
+      <div class="education-card"><div class="education-icon">∑</div><div><p class="eyebrow">CURRENT ACADEMIC PROGRAM</p><h3>BS Mathematics</h3><p class="muted">Currently listed as 5th Semester</p><p>Center for Advanced Studies in Mathematics, Pure and Applied Mathematics (CASPAM)</p><span class="code-chip">BSM5_25_06</span></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel"><div><p class="eyebrow">06 — LET'S CONNECT</p><h2>Have a project or an idea?<br><span>Let's talk.</span></h2><p class="muted">For academic collaboration, project discussions or professional connections, reach out through the links below.</p></div>
+        <div class="contact-links">
+          <a href="mailto:javariaaslam224@gmail.com"><span class="contact-icon">✉</span><span><small>EMAIL</small><strong>javariaaslam224@gmail.com</strong></span><b>↗</b></a>
+          <a href="https://wa.me/923124930810" target="_blank" rel="noopener noreferrer"><span class="contact-icon">◉</span><span><small>WHATSAPP</small><strong>+92 312 4930810</strong></span><b>↗</b></a>
+          <a href="https://github.com/javariaaslam224" target="_blank" rel="noopener noreferrer"><span class="contact-icon">⌘</span><span><small>GITHUB</small><strong>github.com/javariaaslam224</strong></span><b>↗</b></a>
+          <a href="https://www.linkedin.com/in/javaria-aslam-aa7894374/" target="_blank" rel="noopener noreferrer"><span class="contact-icon">in</span><span><small>LINKEDIN</small><strong>Javeria Aslam</strong></span><b>↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">JA</span><span>Javeria Aslam</span></a><p>Built with curiosity, mathematics and code.</p><span>© <span id="year"></span> Javeria Aslam</span></footer>
+
+  <dialog id="projectDialog" class="project-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close project details">×</button><div id="dialogContent"></div></dialog>
+</body>
+</html>
